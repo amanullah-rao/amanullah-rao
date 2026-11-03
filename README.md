@@ -7,6 +7,9 @@ artificial intelligence, medical information). I work on AI for physiological
 computing, wearable sensing and medical applications, and I enjoy turning
 research into working systems.
 
+I'm also available for freelance work in Python, desktop apps and AI; see my
+[Upwork profile](https://www.upwork.com/freelancers/~015c4188034be6e97c).
+
 ## Research interests
 
 - Artificial intelligence, machine learning and deep learning
@@ -30,6 +33,7 @@ More on [Google Scholar](https://scholar.google.com/citations?user=yKgfKfwAAAAJ)
 
 | Project | About |
 | --- | --- |
+| [**HangulFlow**](https://github.com/amanullah-rao/HangulFlow) | Desktop widget for learning Korean vocabulary (TOPIK 3–4): 3,000+ words with English and Urdu meanings, rotating example sentences, spaced repetition and daily online word updates. Python · PySide6 · SQLite · [Download](https://github.com/amanullah-rao/HangulFlow/releases/latest) |
 | [**System Monitor**](https://github.com/amanullah-rao/system-monitor) | Live CPU, memory, disk, network and temperature monitor for Windows, with readings right on the taskbar, a tray icon, data usage and dark/light themes. Python · PySide6 · [Download](https://github.com/amanullah-rao/system-monitor/releases/latest) |
 | [**Smart Break**](https://github.com/amanullah-rao/smart-break-reminder) | Desktop break reminder for Windows: a work timer, an on-top break pop-up with sound, presets, tray support and break history. Python |
 | [**Brain Analysis Simulator**](https://github.com/amanullah-rao/Brain-Analysis-Simulator) | Open-source LabVIEW simulator for early brain tumor detection and tumor region segmentation in MRI images. Co-developed with [Rao-Sanaullah](https://github.com/Rao-Sanaullah). |
@@ -53,3 +57,4 @@ RabbitMQ · Datadog
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=yKgfKfwAAAAJ)
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Amanullah-Amanullah-4)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aman-ullah-136b80115/)
+[![Upwork](https://img.shields.io/badge/Upwork-6FDA44?logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~015c4188034be6e97c)
