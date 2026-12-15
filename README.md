@@ -33,6 +33,7 @@ More on [Google Scholar](https://scholar.google.com/citations?user=yKgfKfwAAAAJ)
 
 | Project | About |
 | --- | --- |
+| [**Random Process Visualizer**](https://github.com/amanullah-rao/random-process-visualizer) | Interactive web app for random walks, AR(1) processes, Markov chains and Poisson processes: move a slider and compare simulated samples with the exact theory (PSD, autocorrelation, stationary distribution). JavaScript · Canvas |
 | [**HangulFlow**](https://github.com/amanullah-rao/HangulFlow) | Desktop widget for learning Korean vocabulary (TOPIK 3–4): 3,000+ words with English and Urdu meanings, rotating example sentences, spaced repetition and daily online word updates. Python · PySide6 · SQLite · [Download](https://github.com/amanullah-rao/HangulFlow/releases/latest) |
 | [**System Monitor**](https://github.com/amanullah-rao/system-monitor) | Live CPU, memory, disk, network and temperature monitor for Windows, with readings right on the taskbar, a tray icon, data usage and dark/light themes. Python · PySide6 · [Download](https://github.com/amanullah-rao/system-monitor/releases/latest) |
 | [**Smart Break**](https://github.com/amanullah-rao/smart-break-reminder) | Desktop break reminder for Windows: a work timer, an on-top break pop-up with sound, presets, tray support and break history. Python |
@@ -48,7 +49,7 @@ More on [Google Scholar](https://scholar.google.com/citations?user=yKgfKfwAAAAJ)
 
 ## Tools
 
-Python · MATLAB · OpenCV · PySide6 (Qt) · LabVIEW · Raspberry Pi · MongoDB ·
+Python · JavaScript · MATLAB · OpenCV · PySide6 (Qt) · LabVIEW · Raspberry Pi · MongoDB ·
 RabbitMQ · Datadog
 
 ## Find me
