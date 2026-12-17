@@ -20,6 +20,13 @@ I'm also available for freelance work in Python, desktop apps and AI; see my
 
 ## Publications
 
+- **Brain Analysis Simulator: A resource-efficient AI framework for MRI-based
+  brain tumor detection**
+  **Amanullah**, J. Ko, H. B. Bae, H.-G. Jo.
+  *Korean Institute of Smart Media Fall Conference 2026*, pp. 73–74.
+  [Paper (PDF)](https://github.com/amanullah-rao/Brain-Analysis-Simulator/blob/main/paper/Brain_Analysis_Simulator_KISM2026.pdf) ·
+  [Code](https://github.com/amanullah-rao/Brain-Analysis-Simulator)
+
 - **A hybrid spiking-convolutional neural network approach for advancing
   high-quality image inpainting**
   S. Ullah, **A. Amanullah**, K. Roy, J.-A. Lee, S. Chul-Jun, T. Jungeblut.
@@ -38,7 +45,7 @@ More on [Google Scholar](https://scholar.google.com/citations?user=yKgfKfwAAAAJ)
 | [**HangulFlow**](https://github.com/amanullah-rao/HangulFlow) | Desktop widget for learning Korean vocabulary (TOPIK 3–4): 3,000+ words with English and Urdu meanings, rotating example sentences, spaced repetition and daily online word updates. Python · PySide6 · SQLite · [Download](https://github.com/amanullah-rao/HangulFlow/releases/latest) |
 | [**System Monitor**](https://github.com/amanullah-rao/system-monitor) | Live CPU, memory, disk, network and temperature monitor for Windows, with readings right on the taskbar, a tray icon, data usage and dark/light themes. Python · PySide6 · [Download](https://github.com/amanullah-rao/system-monitor/releases/latest) |
 | [**Smart Break**](https://github.com/amanullah-rao/smart-break-reminder) | Desktop break reminder for Windows: a work timer, an on-top break pop-up with sound, presets, tray support and break history. Python |
-| [**Brain Analysis Simulator**](https://github.com/amanullah-rao/Brain-Analysis-Simulator) | Open-source LabVIEW simulator for early brain tumor detection and tumor region segmentation in MRI images. Co-developed with [Rao-Sanaullah](https://github.com/Rao-Sanaullah). |
+| [**Brain Analysis Simulator**](https://github.com/amanullah-rao/Brain-Analysis-Simulator) | Open-source LabVIEW simulator for early brain tumor detection and segmentation in MRI: watershed segmentation with Random Forest and SVM, 95% classification accuracy on BraTS 2019. Published at the KISM Fall Conference 2026 ([paper](https://github.com/amanullah-rao/Brain-Analysis-Simulator/blob/main/paper/Brain_Analysis_Simulator_KISM2026.pdf)). Co-developed with [Rao-Sanaullah](https://github.com/Rao-Sanaullah). LabVIEW · Python |
 | **Face recognition smart door lock** | A door lock on a Raspberry Pi 3B+ that recognizes authorized users' faces and unlocks for them. Python · OpenCV · Raspberry Pi |
 
 ## Experience
